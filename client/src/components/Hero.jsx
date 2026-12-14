@@ -75,8 +75,8 @@ const Hero = ({ theme }) => {
               View Projects
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </a>
-            <a 
-              href="/resume.png" 
+            <a
+              href="/resume.png"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-2 bg-white dark:bg-blue-900/20 text-black dark:text-blue-100 border border-gray-200 dark:border-blue-500/30 px-8 py-4 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-blue-900/40 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg"
